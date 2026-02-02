@@ -1,0 +1,6 @@
+>>> [DSSEHA] Single Keyword Search Time (Worst Case: 100% Match)
+Dataset_Size,Avg_Search_Time_ms
+100,8.42959
+1000,167.011
+10000,9358.83
+100000,914158
